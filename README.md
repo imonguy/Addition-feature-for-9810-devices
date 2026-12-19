@@ -11,8 +11,7 @@ All-in-one root module for **Exynos 9810** (`crownlte`, `star2lte`, `starlte`) r
 - **AI Feature Groups (Cloud-first):**
   - Galaxy AI / AI Core / Language Core (`offline_llm_enabled=0`, `llm_version=1.70`, `ai_version=20263`)
   - Semantic Search Core 510 + Smart Suggestions + Bixby Finder
-  - Now Brief / Now Nudge / Personalized Data Core / AI Brief for UT
-  - Weather Wallpaper V7 + MMFW Target Tracking (My FanCam) + GPU Media Context Analyzer + Audio Eraser & Real-time Audio Eraser
+  - Now Brief / Now Nudge / Weather wallpaper / My FanCam / Audio eraser.
 - **Stability Fixes:** Disables legacy `smemo` and `snotebook` packages to avoid crashes and runs `pm clear com.samsung.android.lool` only once on initial setup.
 
 ## UI Verification Status
@@ -31,3 +30,7 @@ All-in-one root module for **Exynos 9810** (`crownlte`, `star2lte`, `starlte`) r
 su -c 'sh /data/adb/modules/un1ca_9810_4_features_hotfix/un1ca_9810_addition_feature.sh status'
 su -c 'sh /data/adb/modules/un1ca_9810_4_features_hotfix/un1ca_9810_addition_feature.sh light'
 su -c 'sh /data/adb/modules/un1ca_9810_4_features_hotfix/un1ca_9810_addition_feature.sh std'
+
+## Community & Update channel
+https://t.me/community9810
+https://t.me/exynos9810modules
