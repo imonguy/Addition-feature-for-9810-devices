@@ -16,7 +16,7 @@ All-in-one root module for **Exynos 9810** (`crownlte`, `star2lte`, `starlte`) r
 - **Stability Fixes:** Disables legacy `smemo` and `snotebook` packages to avoid crashes and runs `pm clear com.samsung.android.lool` only once on initial setup.
 
 ## UI Verification Status
-- **Verified from feature screenshots:** Weather Wallpaper, Audio Eraser, Target Tracking, Now Nudge (including sub-pages), and Finder/Semantic Search filters (calls, recordings, time ranges, *Máy ghi âm* / *Tiêu đề*, and search bar mic).
+- **Verified from feature screenshots:** Weather Wallpaper, Audio Eraser, Target Tracking, Now Nudge (including sub-pages), and Finder/Semantic Search filters and search bar mic.
 - **Pending verification:** Root manager module card screenshot confirming `v2.5.5-stable`, `description`, and `updateJson` status.
 
 ## Installation Steps
